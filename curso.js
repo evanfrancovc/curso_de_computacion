@@ -40,7 +40,7 @@ const salir=()=>btn("✕ Salir",()=>inicio(),"mini nop");
 const minutos=x=>x.n?25:45;
 
 function verHoy(){
- const x=siguiente(),toca=pendientes().length,listos=hechosHoy(),partes=[el("a",{href:"/",textContent:"← Todos los cursos"}),el("h1",{textContent:"Hoy"})];
+ const x=siguiente(),toca=pendientes().length,listos=hechosHoy(),partes=[el("div",{className:"barra-curso"},el("a",{href:"/",textContent:"← Todos los cursos"}),el("a",{href:"manual.html",textContent:"📘 Manual"})),el("h1",{textContent:"Hoy"})];
  const repaso=()=>btn(`🔁 Repasar ${cuantas(toca,"pregunta","preguntas")}`,()=>repasar(()=>inicio()));
  if(!x){
   partes.push(el("div",{className:"card bien"},p("🎉 Terminaste las lecciones y prácticas de la Etapa 0."),p("Sigue con tu repaso y haz la prueba de la etapa. La Etapa 1 está en preparación.")),btn("Hacer la prueba de la Etapa 0",prueba,"pri"));
