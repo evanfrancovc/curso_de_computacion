@@ -17,6 +17,7 @@ Las reglas completas están en el `CLAUDE.md` del repositorio de la página prin
 - El avance vive en `public.progress` con `course = "computacion"`, y en `localStorage` con el prefijo `computacion:`. Lo guarda `comun/v1/avance.js`: aquí solo se lee.
 - La zona de padres de la página principal muestra "de 30 lecciones" y "de 10 prácticas": si agregas, cámbialo allí.
 - Las preguntas son públicas: sirven para practicar, no para certificados.
+- `manual.html` es el manual para quien usa el curso (alumnos y papás); su estilo está en `comun/v1/manual.css` de la página principal. Si cambias un botón, una pantalla o una regla del curso, corrige también el manual. Cabe en dos hojas.
 
 ## Lo mínimo, si no puedes abrir las reglas completas
 
